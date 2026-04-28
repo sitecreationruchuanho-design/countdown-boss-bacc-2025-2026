@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUCHUANHO COUNTDOWN 2026</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Orbitron',sans-serif;
+        }
+
+        body{
+            background:
+                linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+                url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80');
+            background-size:cover;
+            background-position:center;
+            background-attachment:fixed;
+            color:#00ff00;
+            min-height:100vh;
+            overflow-x:hidden;
+        }
+
+        .container{
+            width:95%;
+            max-width:1200px;
+            margin:auto;
+            padding:30px 15px;
+            text-align:center;
+        }
+
+        h1{
+            font-size:4rem;
+            font-weight:900;
+            text-transform:uppercase;
+            line-height:1.2;
+            margin-bottom:20px;
+            text-shadow:
+                0 0 10px #00ff00,
+                0 0 25px #00ff00,
+                0 0 50px #00ff00;
+            animation:glow 2s infinite alternate;
+        }
+
+        .pseudo{
+            font-size:1.8rem;
+            color:#00ffff;
+            margin-bottom:60px;
+            text-shadow:0 0 20px #00ffff;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+            gap:40px;
+        }
+
+        .card{
+            background:rgba(0,0,0,0.82);
+            border:3px solid #00ff00;
+            border-radius:30px;
+            padding:35px 25px;
+            box-shadow:
+                0 0 30px #00ff00,
+                inset 0 0 25px rgba(0,255,0,0.15);
+            transition:.4s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:
+                0 0 45px #00ff00,
+                0 0 90px #00ff00;
+        }
+
+        .card h2{
+            font-size:3rem;
+            margin-bottom:20px;
+            text-shadow:0 0 20px #00ff00;
+        }
+
+        .date{
+            font-size:1.5rem;
+            color:#00ffff;
+            margin-bottom:35px;
+            text-shadow:0 0 15px #00ffff;
+        }
+
+        .countdown{
+            display:grid;
+            grid-template-columns:repeat(2,1fr);
+            gap:25px;
+        }
+
+        .box{
+            background:#000;
+            border:2px solid #00ff00;
+            border-radius:20px;
+            padding:35px 15px;
+            box-shadow:
+                0 0 20px #00ff00,
+                inset 0 0 15px rgba(0,255,0,0.2);
+        }
+
+        .box span{
+            display:block;
+            font-size:4rem;
+            font-weight:900;
+            color:#00ff00;
+            text-shadow:0 0 20px #00ff00;
+        }
+
+        .box small{
+            display:block;
+            margin-top:10px;
+            font-size:1.2rem;
+            color:#00ffff;
+        }
+
+        /* Boutons en bas */
+        .buttons{
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            gap:25px;
+            margin-top:70px;
+        }
+
+        .btn{
+            width:350px;
+            max-width:90%;
+            padding:22px;
+            text-decoration:none;
+            color:#00ffff;
+            border:2px solid #00ff00;
+            border-radius:20px;
+            background:rgba(0,0,0,0.85);
+            box-shadow:
+                0 0 20px #00ff00,
+                inset 0 0 20px rgba(0,255,0,0.15);
+            transition:.4s;
+            font-size:1.3rem;
+            font-weight:bold;
+            letter-spacing:2px;
+            text-transform:uppercase;
+        }
+
+        .btn:hover{
+            background:#00ff00;
+            color:#000;
+            transform:scale(1.05);
+            box-shadow:
+                0 0 40px #00ff00,
+                0 0 80px #00ff00;
+        }
+
+        footer{
+            margin-top:70px;
+            padding:25px;
+            color:#00ffff;
+            font-size:1.1rem;
+            text-shadow:0 0 15px #00ffff;
+        }
+
+        @keyframes glow{
+            from{
+                text-shadow:
+                    0 0 10px #00ff00,
+                    0 0 25px #00ff00;
+            }
+            to{
+                text-shadow:
+                    0 0 20px #00ff00,
+                    0 0 50px #00ff00,
+                    0 0 100px #00ff00;
+            }
+        }
+
+        @media(max-width:768px){
+            h1{
+                font-size:2.6rem;
+            }
+
+            .pseudo{
+                font-size:1.3rem;
+            }
+
+            .cards{
+                grid-template-columns:1fr;
+            }
+
+            .card h2{
+                font-size:2.2rem;
+            }
+
+            .box span{
+                font-size:3rem;
+            }
+
+            .btn{
+                width:100%;
+                font-size:1.1rem;
+            }
+        }
+
+        @media(max-width:480px){
+            .countdown{
+                gap:15px;
+            }
+
+            .box{
+                padding:25px 10px;
+            }
+
+            .box span{
+                font-size:2.3rem;
+            }
+
+            .box small{
+                font-size:0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>
+            RUCHUANHO<br>
+            COUNTDOWN<br>
+            2026
+        </h1>
+
+        <div class="pseudo">
+            PSEUDO : RUCHUANHO
+        </div>
+
+        <div class="cards">
+
+            <!-- BACC -->
+            <div class="card">
+                <h2>BACC 2026</h2>
+                <div class="date">20 JUILLET 2026</div>
+
+                <div class="countdown">
+                    <div class="box">
+                        <span id="baccDays">0</span>
+                        <small>JOURS</small>
+                    </div>
+
+                    <div class="box">
+                        <span id="baccHours">0</span>
+                        <small>HEURES</small>
+                    </div>
+
+                    <div class="box">
+                        <span id="baccMinutes">0</span>
+                        <small>MINUTES</small>
+                    </div>
+
+                    <div class="box">
+                        <span id="baccSeconds">0</span>
+                        <small>SECONDES</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GIM -->
+            <div class="card">
+                <h2>GIM 2026</h2>
+                <div class="date">18 MAI 2026</div>
+
+                <div class="countdown">
+                    <div class="box">
+                        <span id="gimDays">0</span>
+                        <small>JOURS</small>
+                    </div>
+
+                    <div class="box">
+                        <span id="gimHours">0</span>
+                        <small>HEURES</small>
+                    </div>
+
+                    <div class="box">
+                        <span id="gimMinutes">0</span>
+                        <small>MINUTES</small>
+                    </div>
+
+                    <div class="box">
+                        <span id="gimSeconds">0</span>
+                        <small>SECONDES</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Boutons en bas -->
+        <div class="buttons">
+            <a href="tel:0342533207" class="btn">📞 Contact</a>
+            <a href="https://www.facebook.com/RUCHUANHO" target="_blank" class="btn">🌐 Facebook</a>
+            <a href="mailto:ruchuanhogamingzone@gmail.com" class="btn">✉ Gmail</a>
+        </div>
+
+        <footer>
+            © 2026 RUCHUANHO GAMING ZONE
+        </footer>
+
+    </div>
+
+    <script>
+        function updateCountdown(targetDate, prefix){
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if(distance < 0) return;
+
+            const days = Math.floor(distance / (1000*60*60*24));
+            const hours = Math.floor((distance % (1000*60*60*24)) / (1000*60*60));
+            const minutes = Math.floor((distance % (1000*60*60)) / (1000*60));
+            const seconds = Math.floor((distance % (1000*60)) / 1000);
+
+            document.getElementById(prefix + "Days").textContent = days;
+            document.getElementById(prefix + "Hours").textContent = hours;
+            document.getElementById(prefix + "Minutes").textContent = minutes;
+            document.getElementById(prefix + "Seconds").textContent = seconds;
+        }
+
+        const baccDate = new Date("July 20, 2026 00:00:00").getTime();
+        const gimDate  = new Date("May 18, 2026 00:00:00").getTime();
+
+        function refresh(){
+            updateCountdown(baccDate, "bacc");
+            updateCountdown(gimDate, "gim");
+        }
+
+        refresh();
+        setInterval(refresh, 1000);
+    </script>
+
+</body>
+</html>
